@@ -1,3 +1,23 @@
+[Compare changes](https://github.com/stacksjs/ts-rate-limiter/compare/v0.4.10...v0.4.11)
+
+## 🐛 Bug Fixes
+
+- make contributor Git hooks opt-in ([12f51fb](https://github.com/stacksjs/ts-rate-limiter/commit/12f51fb)) _(by Chris)_
+
+## 💚 Continuous Integration
+
+- name the Pantry publish token PANTRY_TOKEN ([f7ada0d](https://github.com/stacksjs/ts-rate-limiter/commit/f7ada0d)) _(by Chris)_
+
+## 🔧 Chores
+
+- run bun-git-hooks and @stacksjs/logsmith, not the unrelated npm 'git-hooks' and 'logsmith' ([57a36fc](https://github.com/stacksjs/ts-rate-limiter/commit/57a36fc)) _(by Chris)_
+- release through @stacksjs/bumpx, not the unrelated npm 'bumpx' ([ef6ceb1](https://github.com/stacksjs/ts-rate-limiter/commit/ef6ceb1)) _(by Chris)_
+
+## Contributors
+
+- _Chris_
+- _Chris Breuer_
+
 [Compare changes](https://github.com/stacksjs/ts-rate-limiter/compare/v0.4.9...v0.4.10)
 
 ## 🐛 Bug Fixes
