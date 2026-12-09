@@ -35,6 +35,14 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
+    "./memory": {
+      "types": "./dist/drivers/memory.d.ts",
+      "import": "./dist/drivers/memory.js"
+    },
+    "./redis": {
+      "types": "./dist/drivers/redis.d.ts",
+      "import": "./dist/drivers/redis.js"
+    },
     "./*": {
       "import": "./dist/*"
     }
@@ -74,6 +82,9 @@
     "init-config": "bun run bin/init-config.ts",
     "format": "bunx --bun pickier . --format",
     "format:fix": "bunx --bun pickier . --format --write"
+  },
+  "dependencies": {
+    "bunfig": "^0.15.11"
   },
   "devDependencies": {
     "better-dx": "^0.2.15"

@@ -4,6 +4,9 @@
   "workspaces": {
     "": {
       "name": "ts-rate-limiter",
+      "dependencies": {
+        "bunfig": "^0.15.11",
+      },
       "devDependencies": {
         "better-dx": "^0.2.15",
       },

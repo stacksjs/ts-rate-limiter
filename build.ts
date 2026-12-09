@@ -1,9 +1,13 @@
 import { dts } from 'bun-plugin-dtsx'
 
+const external = ['bunfig', 'redis', 'bun']
+
 await Bun.build({
   minify: true,
-  entrypoints: ['src/index.ts'],
+  splitting: true,
+  entrypoints: ['src/index.ts', 'src/drivers/memory.ts', 'src/drivers/redis.ts'],
   outdir: './dist',
+  external,
   plugins: [dts()],
   target: 'bun',
 })
@@ -15,5 +19,6 @@ await Bun.build({
   minify: true,
   entrypoints: ['bin/init-config.ts'],
   outdir: './dist/bin',
+  external,
   target: 'bun',
 })
