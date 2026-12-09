@@ -1,3 +1,17 @@
+[Compare changes](https://github.com/stacksjs/ts-rate-limiter/compare/v0.4.11...v0.4.12)
+
+## ⚡ Performance Improvements
+
+- **build**: externalize bunfig and enable splitting in dist bundle ([871961b](https://github.com/stacksjs/ts-rate-limiter/commit/871961b)) _(by Chris <chrisbreuer93@gmail.com>)_
+
+## 🧹 Chores
+
+- release v0.4.12 ([e6e7af7](https://github.com/stacksjs/ts-rate-limiter/commit/e6e7af7)) _(by Chris <chrisbreuer93@gmail.com>)_
+
+## Contributors
+
+- _Chris <chrisbreuer93@gmail.com>_
+
 [Compare changes](https://github.com/stacksjs/ts-rate-limiter/compare/v0.4.10...v0.4.11)
 
 ## 🐛 Bug Fixes
