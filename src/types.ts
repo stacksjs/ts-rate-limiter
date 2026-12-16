@@ -8,7 +8,7 @@ export interface RateLimiterConfig {
    * verbose: true
    * ```
    */
-  verbose: boolean
+  verbose?: boolean
 
   /**
    * Default storage provider to use for rate limiting data.
@@ -319,7 +319,7 @@ export interface StorageProvider {
    * }
    * ```
    */
-  dispose?: () => void
+  dispose?: () => void | Promise<void>
 }
 
 /**
@@ -628,6 +628,20 @@ export interface TokenBucketOptions {
  * const storage = new RedisStorage(redisOptions);
  * ```
  */
+export interface RedisLikeClient {
+  send: (command: string, args: string[]) => Promise<unknown>
+  get?: (key: string) => Promise<string | null>
+  set?: (key: string, value: string, ...args: unknown[]) => Promise<unknown>
+  del?: (key: string) => Promise<number>
+  incr?: (key: string) => Promise<number>
+  expire?: (key: string, seconds: number) => Promise<unknown>
+  ttl?: (key: string) => Promise<number>
+  connect?: () => Promise<void>
+  close?: () => void | Promise<void>
+  disconnect?: () => Promise<void>
+  on?: (event: string, listener: (...args: unknown[]) => void) => void
+}
+
 export interface RedisStorageOptions {
   /**
    * Redis client instance.
@@ -638,7 +652,7 @@ export interface RedisStorageOptions {
    * client: new Redis({ url: process.env.REDIS_URL })
    * ```
    */
-  client: any
+  client: RedisLikeClient
 
   /**
    * Key prefix for Redis storage to prevent collisions.

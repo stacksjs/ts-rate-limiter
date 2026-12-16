@@ -26,7 +26,7 @@ export class RedisStorage implements StorageProvider {
       throw new Error('[ts-rate-limiter] Redis client must be provided. Initialize it and pass it to RedisStorage.')
     }
 
-    this.client = options.client
+    this.client = options.client as unknown as RedisClient
 
     // Use global config for defaults if not explicitly provided
     const redisConfig = config.redis || {}

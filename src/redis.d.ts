@@ -17,7 +17,7 @@ declare module 'redis' {
     connect: () => Promise<void>
     disconnect: () => Promise<void>
     ping: () => Promise<string>
-    on: (event: string, listener: (...args: any[]) => void) => void
+    on: ((event: 'error', listener: (err: Error) => void) => void) & ((event: string, listener: (...args: unknown[]) => void) => void)
     get: (key: string) => Promise<string | null>
     set: (key: string, value: string) => Promise<string | null>
     del: (key: string) => Promise<number>
